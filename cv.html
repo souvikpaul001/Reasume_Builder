@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cv.css" />
+</head>
+<body>
+
+  <!-- TOOLBAR -->
+  <div class="toolbar">
+    <div class="toolbar-brand">✦ Your Professional CV</div>  
+    <div class="toolbar-actions">
+      <button class="btn-back" onclick="window.location.href='include.html'">← Back to Edit</button>
+      <button class="btn-print" onclick="window.print()">🖨 Print / Save PDF</button>
+    </div>
+  </div>
+
+  <!-- CV DOCUMENT -->
+  <div class="cv-page">
+    <div class="cv-document">
+
+      <!-- HEADER -->
+      <div class="cv-header">
+        <div class="cv-photo-wrap" id="cv-photo-wrap">
+          <span id="cv-photo-placeholder">👤</span>
+          <img id="cv-photo-img" src="" alt="Profile" style="display:none;" />
+        </div>
+        <div class="cv-header-info">
+          <h1 class="cv-name" id="cv-name">—</h1>
+          <div class="cv-title" id="cv-title"></div>
+          <div class="cv-meta" id="cv-meta"></div>
+        </div>
+      </div>
+
+      <!-- BODY -->
+      <div class="cv-body">
+
+        <!-- SIDEBAR -->
+        <aside class="cv-sidebar">
+          <div class="cv-block" id="block-address">
+            <h3 class="cv-block-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Address
+            </h3>
+            <p class="cv-address-text" id="cv-address"></p>
+          </div>
+
+          <div class="cv-block" id="block-links">
+            <h3 class="cv-block-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              Links
+            </h3>
+            <div class="cv-links" id="cv-links"></div>
+          </div>
+
+          <div class="cv-block">
+            <h3 class="cv-block-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Education
+            </h3>
+            <div id="cv-edu"></div>
+          </div>
+        </aside>
+
+        <!-- MAIN -->
+        <section class="cv-main">
+          <div class="cv-block" id="block-objective">
+            <h3 class="cv-block-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              Objective
+            </h3>
+            <p class="cv-objective" id="cv-objective"></p>
+          </div>
+
+          <div class="cv-block">
+            <h3 class="cv-block-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+              Work Experience
+            </h3>
+            <div id="cv-exp"></div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="cv.js"></script>
+</body>
+</html>
